@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{--ink:#1d302a;--leaf:#2f6b4f;--sage:#d9e6dc;--fruit:#e9692c;--deep:#a83f0e;--line:#1d302a;--side:max(24px,(100vw - 1160px)/2)}
+:root{--sky:#bfe2f3;--ink:#1d302a;--leaf:#2f6b4f;--sage:#d9e6dc;--fruit:#e9692c;--deep:#a83f0e;--line:#1d302a;--side:max(24px,(100vw - 1160px)/2)}
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;color:var(--ink);background:#fff;font:17px/1.8 "Gowun Dodum",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 h1,h2,h3,p,dl,dd,ol,ul{margin:0;padding:0}
@@ -9,7 +9,7 @@ h3{font-size:21px;font-weight:700}
 a{color:inherit}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--deep);outline-offset:4px}
-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:32px;padding:16px var(--side);background:#fff}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:32px;padding:16px var(--side);background:var(--sky)}
 .logo{font-size:21px;font-weight:700;text-decoration:none;margin-right:auto}
 nav{display:flex;gap:28px}
 nav a{text-decoration:none}
@@ -17,7 +17,9 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .call{padding:9px 20px;border:2px solid var(--ink);border-radius:99px;text-decoration:none}
 .call:hover{background:var(--ink);color:#fff}
 
-.hero{position:relative;max-width:1240px;margin:0 auto;padding:16px 24px 0}
+.hero{background:var(--sky);padding-top:40px}
+.home{position:relative;max-width:1192px;margin:0 auto;width:calc(100% - 48px)}
+.home:before{content:"";position:absolute;z-index:1;inset:-22px -22px 0;background:var(--leaf);clip-path:polygon(50% 0,100% 24%,100% calc(24% + 30px),50% 30px,0 calc(24% + 30px),0 24%);pointer-events:none}
 .house{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;background:var(--sage);clip-path:polygon(50% 0,100% 24%,100% 100%,0 100%,0 24%);padding:120px 7% 0}
 .house h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;font-size:clamp(38px,3.7vw,54px);font-weight:700;line-height:1.5;padding:104px 0 56px;white-space:nowrap}
 .tree{grid-column:1;grid-row:1;width:100%;display:block;overflow:visible;align-self:end}
@@ -30,7 +32,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .fr:hover .skin{fill:#f58a4f}
 .fr[aria-pressed=true] .skin{fill:#fff}
 .fr:focus-visible .skin{stroke-width:7}
-.tell{max-width:1192px;margin:0 auto;display:grid;grid-template-columns:minmax(200px,1fr) 2.2fr auto;gap:32px;align-items:start;padding:32px 7%;background:var(--ink);color:#fff;min-height:172px}
+.tell{display:grid;grid-template-columns:minmax(200px,1fr) 2.2fr auto;gap:32px;align-items:start;padding:32px max(24px,(100vw - 1026px)/2);background:var(--ink);color:#fff;min-height:172px}
 .tell h2{font-size:28px}
 .tell p{max-width:36em}
 .tell span{font-size:15px;color:#cfe0d6}
@@ -81,7 +83,9 @@ br.m{display:none}
  body{font-size:16px}
  nav{display:none}
  header{padding:12px 20px}
- .hero{padding:4px 0 0}
+ .hero{padding-top:24px}
+ .home{width:100%}
+ .home:before{inset:-14px 0 0;clip-path:polygon(50% 0,100% 13%,100% calc(13% + 20px),50% 20px,0 calc(13% + 20px),0 13%)}
  .house{padding:84px 12px 0;clip-path:polygon(50% 0,100% 13%,100% 100%,0 100%,0 13%);grid-template-columns:1fr}
  .house h1{grid-column:1;grid-row:1;justify-self:center;font-size:38px;padding:0}
  br.m{display:inline}
