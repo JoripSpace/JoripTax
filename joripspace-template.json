@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
+  "template_id": "template_514930d6314fe0f65f534bb9",
   "slug": "jorip-tax",
-  "name": "조립세무사",
+  "name": "세무사사무소 Jorip",
   "version": "1.0.0",
-  "description": "상속세와 증여세를 다루는 세무사사무소 홈페이지 템플릿입니다. 방문자가 재산 종류별 계산 방법과 신고 기한을 직접 확인하고 상담을 신청할 수 있습니다.",
-  "category": "general",
+  "description": "상속세와 증여세를 다루는 세무사사무소를 위한 홈페이지 템플릿입니다. 재산 종류별 계산 방법과 신고 기한을 방문자가 직접 확인하게 하고 상담 신청을 받으세요.",
+  "category": "business",
   "source_root": ".",
   "default_ref": "main",
   "manifest_path": "joripspace-template.json"
