@@ -25,6 +25,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .fr{cursor:pointer}
 .fr:focus{outline:none}
 .fr .skin{fill:var(--fruit);stroke:var(--ink);stroke-width:3}
+.fr .cap{fill:var(--leaf);stroke:var(--ink);stroke-width:3;stroke-linecap:round}
 .fr text{font:700 20px Hahmlet,serif;text-anchor:middle;fill:#1d120b}
 .fr:hover .skin{fill:#f58a4f}
 .fr[aria-pressed=true] .skin{fill:#fff}
