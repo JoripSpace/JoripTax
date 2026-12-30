@@ -3,7 +3,7 @@
   "template_id": "template_514930d6314fe0f65f534bb9",
   "slug": "jorip-tax",
   "name": "세무사사무소 Jorip",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "상속세와 증여세를 다루는 세무사사무소를 위한 홈페이지 템플릿입니다. 감나무에서 감을 따면 재산 종류별 계산 방법이 나오고, 날짜를 넣으면 신고 기한을 알려 준 뒤 상담 신청을 받습니다.",
   "category": "business",
   "source_root": ".",
